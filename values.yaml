@@ -1,0 +1,36 @@
+replicaCount: 2
+
+image:
+  repository: ganeshfolane75/node1
+  tag: adf2c47fb7f397c1cb21795ca877f6c34a96fcc2
+  pullPolicy: Always
+
+container:
+  name: node1
+  port: 3000
+
+service:
+  name: node1-service
+  type: NodePort
+  port: 80
+  targetPort: 3000
+
+probes:
+  readiness:
+    path: /health
+    initialDelaySeconds: 10
+    periodSeconds: 5
+
+  liveness:
+    path: /health
+    initialDelaySeconds: 20
+    periodSeconds: 10
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+
+  limits:
+    cpu: 500m
+    memory: 512Mi

@@ -1,0 +1,11 @@
+apiVersion: v2
+
+name: node1-helm
+
+description: Node1 Node.js Application Helm Chart
+
+type: application
+
+version: 1.0.0
+
+appVersion: "1.0.0"
