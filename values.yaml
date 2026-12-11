@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: ganeshfolane75/node1
-  tag: adf2c47fb7f397c1cb21795ca877f6c34a96fcc2
+  tag: "63465010139dbe9111a8f06c1444b8ad03e12775"
   pullPolicy: Always
 
 container:
